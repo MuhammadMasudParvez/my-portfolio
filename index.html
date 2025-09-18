@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="bn" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Muhammad Masud Parvez — Islamic Motivational Speaker</title>
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { darkMode: "class" };
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      /* Navbar underline */
+      .nav-link::after {
+        content: "";
+        display: block;
+        height: 3px;
+        width: 0%;
+        background: #22c55e; /* green-500 */
+        border-radius: 2px;
+        margin-top: 2px;
+        transition: width 0.3s;
+      }
+      .nav-link:hover::after,
+      .nav-link.active::after {
+        width: 100%;
+      }
+
+      /* Smooth fade in for toggle icon */
+      .toggle-fade {
+        transition: opacity 0.3s ease;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-white text-black dark:bg-gradient-to-b dark:from-slate-900 dark:via-slate-950 dark:to-slate-900 dark:text-white font-sans transition-colors duration-500"
+  >
+    <!-- Header/Navbar -->
+    <header
+      class="fixed w-full top-0 left-0 z-50 bg-white/50 dark:bg-slate-900/50 backdrop-blur-md shadow-md"
+    >
+      <div
+        class="max-w-6xl mx-auto flex justify-between items-center px-6 py-4"
+      >
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+          <img
+            src="./Profile.jpg"
+            alt="Logo"
+            class="w-10 h-10 rounded-full border-2 border-green-500"
+          />
+          <span class="font-bold text-black dark:text-white">Masud Parvez</span>
+        </div>
+
+        <!-- Navigation Links + Toggle -->
+        <nav class="flex gap-6 items-center">
+          <a
+            href="#hero"
+            class="nav-link font-semibold text-black dark:text-white transition"
+            >Home</a
+          >
+          <a
+            href="#about"
+            class="nav-link font-semibold text-black dark:text-white transition"
+            >About</a
+          >
+          <a
+            href="#videos"
+            class="nav-link font-semibold text-black dark:text-white transition"
+            >Videos</a
+          >
+          <a
+            href="#topics"
+            class="nav-link font-semibold text-black dark:text-white transition"
+            >Topics</a
+          >
+          <a
+            href="#testimonials"
+            class="nav-link font-semibold text-black dark:text-white transition"
+            >Testimonials</a
+          >
+          <a
+            href="#motivation"
+            class="nav-link font-semibold text-black dark:text-white transition"
+            >Inspiration</a
+          >
+          <a
+            href="#gallery"
+            class="nav-link font-semibold text-black dark:text-white transition"
+            >Gallery</a
+          >
+          <button
+            id="themeToggle"
+            class="ml-4 px-3 py-2 rounded-xl bg-black/10 dark:bg-gray-700 shadow toggle-fade text-xl"
+          >
+            🌞
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      id="hero"
+      class="relative min-h-screen flex flex-col items-center justify-center text-center px-4 pt-32"
+    >
+      <div
+        class="absolute inset-0 bg-[url('./banner.jpg')] bg-cover bg-center opacity-20 dark:opacity-10"
+      ></div>
+      <div
+        class="absolute inset-0 bg-black/50 backdrop-blur-sm dark:bg-white/10"
+      ></div>
+
+      <div class="relative z-10 max-w-2xl">
+        <div
+          class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-green-400 shadow-lg mb-6"
+        >
+          <img
+            src="./Profile.jpg"
+            alt="Profile"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <h1 class="text-4xl md:text-5xl font-bold mb-3">
+          Muhammad Masud Parvez
+        </h1>
+        <p class="text-lg md:text-xl text-green-500 dark:text-green-300 mb-6">
+          Islamic Motivational Speaker & Da’wah Content Creator
+        </p>
+        <div class="flex justify-center gap-4 flex-wrap mb-6">
+          <a
+            href="#videos"
+            class="px-5 py-2 rounded-xl bg-green-500 text-black font-semibold shadow hover:bg-green-400 transition"
+            >Watch Videos</a
+          >
+          <a
+            href="#contact"
+            class="px-5 py-2 rounded-xl bg-black/10 border border-black/20 font-semibold dark:bg-white/10 dark:border-white/20 dark:text-white hover:bg-black/20 transition"
+            >Contact Me</a
+          >
+        </div>
+        <div class="flex justify-center gap-3">
+          <a
+            href="#"
+            class="w-10 h-10 flex items-center justify-center rounded-xl bg-white/30 dark:bg-gray-700/30 hover:bg-white/50 dark:hover:bg-gray-600/50 transition"
+          >
+            <img src="./facebook.png" alt="Facebook" class="w-6 h-6" />
+          </a>
+          <a
+            href="#"
+            class="w-10 h-10 flex items-center justify-center rounded-xl bg-white/30 dark:bg-gray-700/30 hover:bg-white/50 dark:hover:bg-gray-600/50 transition"
+          >
+            <img src="./instagram.png" alt="Instagram" class="w-6 h-6" />
+          </a>
+          <a
+            href="#"
+            class="w-10 h-10 flex items-center justify-center rounded-xl bg-white/30 dark:bg-gray-700/30 hover:bg-white/50 dark:hover:bg-gray-600/50 transition"
+          >
+            <img src="./youtube.png" alt="YouTube" class="w-6 h-6" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-6 max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-4">About Me</h2>
+      <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+        আস সালামু আলাইকুম, আমি <b>মুহাম্মাদ মাসুদ পারভেজ</b> — একজন ইসলামিক
+        মোটিভেশনাল স্পিকার। আমার লক্ষ্য যুবসমাজকে কোরআন ও সুন্নাহর আলোকে
+        উদ্বুদ্ধ করা, ব্যক্তিগত উন্নয়ন ও ইমানের উন্নতির মাধ্যমে সমাজকে গড়ার
+        অনুপ্রেরণা দেওয়া।
+      </p>
+    </section>
+
+    <!-- Videos Section -->
+    <section
+      id="videos"
+      class="py-16 px-6 bg-black/5 backdrop-blur-sm border-y border-black/10 dark:bg-gradient-to-b dark:from-slate-900 dark:via-slate-950 dark:to-slate-900 dark:border-white/10"
+    >
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-8">Featured Videos</h2>
+        <div class="aspect-video rounded-xl overflow-hidden shadow-lg">
+          <iframe
+            class="w-full h-64 md:h-[450px]"
+            src="https://www.youtube.com/embed/SjTgvOxJV8w?si=GjN2ssYRguTQXVPO"
+            title="YouTube video"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+        </div>
+        <p class="mt-4 text-gray-700 dark:text-gray-300">
+          আরও ভিডিওর জন্য ইউটিউব চ্যানেলে ভিজিট করুন।
+        </p>
+      </div>
+    </section>
+
+    <!-- Topics Section -->
+    <section id="topics" class="py-16 px-6 max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-12">Topics I Speak On</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div
+          class="p-6 rounded-2xl bg-black/5 backdrop-blur-sm shadow dark:bg-gray-800 hover:scale-105 transition"
+        >
+          <h3
+            class="text-xl font-semibold mb-2 text-green-500 dark:text-green-300"
+          >
+            ইসলামিক লাইফস্টাইল
+          </h3>
+          <p class="text-gray-700 dark:text-gray-300">
+            প্রতিদিনের জীবনে কিভাবে ইসলামিক পন্থা অনুসরণ করবেন।
+          </p>
+        </div>
+        <div
+          class="p-6 rounded-2xl bg-black/5 backdrop-blur-sm shadow dark:bg-gray-800 hover:scale-105 transition"
+        >
+          <h3
+            class="text-xl font-semibold mb-2 text-green-500 dark:text-green-300"
+          >
+            ইমান ও মানসিক শান্তি
+          </h3>
+          <p class="text-gray-700 dark:text-gray-300">
+            ইমান বাড়ানো, মানসিক শান্তি ও দাওয়াহ।
+          </p>
+        </div>
+        <div
+          class="p-6 rounded-2xl bg-black/5 backdrop-blur-sm shadow dark:bg-gray-800 hover:scale-105 transition"
+        >
+          <h3
+            class="text-xl font-semibold mb-2 text-green-500 dark:text-green-300"
+          >
+            ইফেকটিভ দাওয়াহ
+          </h3>
+          <p class="text-gray-700 dark:text-gray-300">
+            কীভাবে দয়ালু ও বুদ্ধিমত্তার সাথে দাওয়াহ করা যায়।
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section
+      id="testimonials"
+      class="py-16 px-6 bg-black/5 backdrop-blur-sm border-y border-black/10 dark:bg-gray-800 dark:border-gray-700"
+    >
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-12">Feedback</h2>
+        <div class="space-y-6">
+          <div class="p-6 rounded-2xl bg-black/10 shadow dark:bg-gray-700">
+            <p class="italic mb-2">
+              “আপনার বক্তৃতা আমাকে প্রতিদিন সালায় নিয়মিত হতে প্রেরণা দেয়।”
+            </p>
+            <span class="font-semibold text-green-500 dark:text-green-400"
+              >— রিফাত, দর্শক</span
+            >
+          </div>
+          <div class="p-6 rounded-2xl bg-black/10 shadow dark:bg-gray-700">
+            <p class="italic mb-2">
+              “শিক্ষামূলক ও সহজ ভাষায় কোরআনিক পাঠ—গবেষণামূলক।”
+            </p>
+            <span class="font-semibold text-green-500 dark:text-green-400"
+              >— সামিয়া, ছাত্র</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Motivation Section -->
+    <section id="motivation" class="py-16 px-6 max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Daily Inspiration</h2>
+      <div class="p-6 rounded-2xl bg-black/5 dark:bg-gray-800 shadow">
+        <p id="motivationQuote" class="text-gray-700 dark:text-gray-300 mb-4">
+          “যে ব্যক্তি আল্লাহর উপর ভরসা রাখে, আল্লাহ তাকে যথেষ্ট করে দেন। – কোরআন
+          65:3”
+        </p>
+        <button
+          id="newQuoteBtn"
+          class="px-6 py-2 rounded-xl bg-green-500 text-black font-semibold shadow hover:bg-green-400 transition"
+        >
+          New Quote
+        </button>
+      </div>
+    </section>
+
+    <section id="events" class="py-16 px-6 max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-8">Upcoming Events</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div
+          class="p-6 rounded-2xl bg-black/5 dark:bg-gray-800 shadow hover:scale-105 transition"
+        >
+          <h3
+            class="text-xl font-semibold mb-2 text-green-500 dark:text-green-300"
+          >
+            মুন্সিপাড়া দাওয়াহ্ অ্যান্ড ডেভেলপমেন্ট ফোরাম সাপ্তাহিক হালাকাহ
+          </h3>
+          <p class="text-gray-700 dark:text-gray-300">
+            19 Sept 2025, 9 PM - 10 PM
+          </p>
+          <p class="text-gray-700 dark:text-gray-300">
+            Venue: পলিটেকনিক মোড়, কুড়িগ্রাম সদর।
+          </p>
+        </div>
+        <div
+          class="p-6 rounded-2xl bg-black/5 dark:bg-gray-800 shadow hover:scale-105 transition"
+        >
+          <h3
+            class="text-xl font-semibold mb-2 text-green-500 dark:text-green-300"
+          >
+            মুন্সিপাড়া দাওয়াহ্ অ্যান্ড ডেভেলপমেন্ট ফোরাম সাপ্তাহিক হালাকাহ
+          </h3>
+          <p class="text-gray-700 dark:text-gray-300">
+            19 Sept 2025, 9 PM - 10 PM
+          </p>
+          <p class="text-gray-700 dark:text-gray-300">
+            Venue: পলিটেকনিক মোড়, কুড়িগ্রাম সদর।
+          </p>
+        </div>
+        <div
+          class="p-6 rounded-2xl bg-black/5 dark:bg-gray-800 shadow hover:scale-105 transition"
+        >
+          <h3
+            class="text-xl font-semibold mb-2 text-green-500 dark:text-green-300"
+          >
+            মুন্সিপাড়া দাওয়াহ্ অ্যান্ড ডেভেলপমেন্ট ফোরাম সাপ্তাহিক হালাকাহ
+          </h3>
+          <p class="text-gray-700 dark:text-gray-300">
+            19 Sept 2025, 9 PM - 10 PM
+          </p>
+          <p class="text-gray-700 dark:text-gray-300">
+            Venue: পলিটেকনিক মোড়, কুড়িগ্রাম সদর।
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 px-6 max-w-6xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-8">Dawah Card</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition transform"
+        >
+          <img
+            src="./1.jpg"
+            alt="Gallery 1"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition transform"
+        >
+          <img
+            src="./2.jpg"
+            alt="Gallery 2"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition transform"
+        >
+          <img
+            src="./3.jpg"
+            alt="Gallery 3"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition transform"
+        >
+          <img
+            src="./3.jpg"
+            alt="Gallery 3"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition transform"
+        >
+          <img
+            src="./3.jpg"
+            alt="Gallery 3"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition transform"
+        >
+          <img
+            src="./3.jpg"
+            alt="Gallery 3"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition transform"
+        >
+          <img
+            src="./3.jpg"
+            alt="Gallery 3"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition transform"
+        >
+          <img
+            src="./3.jpg"
+            alt="Gallery 3"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition transform"
+        >
+          <img
+            src="./3.jpg"
+            alt="Gallery 3"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition transform"
+        >
+          <img
+            src="./3.jpg"
+            alt="Gallery 3"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition transform"
+        >
+          <img
+            src="./3.jpg"
+            alt="Gallery 3"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition transform"
+        >
+          <img
+            src="./3.jpg"
+            alt="Gallery 3"
+            class="w-full h-full object-cover"
+          />
+        </div>
+
+        <!-- তুমি চাইলে আরো div add করে poster যোগ করতে পারবে -->
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-6 text-center text-gray-500 text-sm">
+      © <span id="year"></span> Muhammad Masud Parvez · May Allah guide us all.
+    </footer>
+
+    <script>
+      // Dark mode toggle with smooth icon change
+      const themeBtn = document.getElementById("themeToggle");
+      themeBtn.addEventListener("click", () => {
+        document.documentElement.classList.toggle("dark");
+        themeBtn.style.opacity = 0;
+        setTimeout(() => {
+          themeBtn.textContent = document.documentElement.classList.contains(
+            "dark"
+          )
+            ? "🌙"
+            : "🌞";
+          themeBtn.style.opacity = 1;
+        }, 200);
+      });
+
+      // Update year
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Active section highlight
+      const sections = document.querySelectorAll("section");
+      const navLinks = document.querySelectorAll(".nav-link");
+      function setActiveLink() {
+        let index = sections.length;
+        while (--index && window.scrollY + 150 < sections[index].offsetTop) {}
+        navLinks.forEach((link) => link.classList.remove("active"));
+        if (navLinks[index]) navLinks[index].classList.add("active");
+      }
+      setActiveLink();
+      window.addEventListener("scroll", setActiveLink);
+
+      // Motivation quotes
+      const quotes = [
+        "যে ব্যক্তি আল্লাহর উপর ভরসা রাখে, আল্লাহ তাকে যথেষ্ট করে দেন। – কোরআন 65:3",
+        "সফলতার চাবিকাঠি হলো ধারাবাহিক চেষ্টা এবং ধৈর্য।",
+        "ইমান ও সদকা জীবনের পথে আলোকিত করে।",
+        "যে জ্ঞান অর্জন করে এবং প্রয়োগ করে, সে আল্লাহর কাছে উত্তম।",
+      ];
+      const quoteBtn = document.getElementById("newQuoteBtn");
+      const quoteText = document.getElementById("motivationQuote");
+      quoteBtn.addEventListener("click", () => {
+        const rand = quotes[Math.floor(Math.random() * quotes.length)];
+        quoteText.textContent = rand;
+      });
+    </script>
+  </body>
+</html>
